@@ -1,0 +1,11 @@
+# Publication automatique sur GitLab Pages à chaque mise à jour de la branche principale.
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp index.html sw.js manifest.webmanifest icon-192.png icon-512.png public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
