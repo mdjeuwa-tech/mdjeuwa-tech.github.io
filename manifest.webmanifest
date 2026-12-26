@@ -2,10 +2,12 @@
   "name": "Règlement de discipline générale",
   "short_name": "RDG",
   "description": "Recherche dans le règlement de discipline générale des Forces de Défense (décret n° 2007/199).",
+  "id": "/",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#f5f6f8",
   "theme_color": "#0b6e4f",
   "icons": [
