@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mdjeuwa_tech.twa",
+        "sha256_cert_fingerprints": ["12:E8:FE:82:5A:97:23:84:E1:81:45:05:7E:8B:2D:48:AE:EC:75:59:82:85:C9:E8:72:11:AA:5E:DD:DD:AB:DD"]
+      }
+    }]
 
