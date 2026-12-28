@@ -1,5 +1,5 @@
 // Version du cache : à incrémenter (rdg-v2, rdg-v3…) à chaque mise à jour du site.
-const CACHE = "rdg-v1";
+const CACHE = "rdg-v3";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {

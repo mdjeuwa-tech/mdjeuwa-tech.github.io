@@ -1,6 +1,6 @@
 # Règlement de discipline générale : recherche
 
-Application de consultation du règlement de discipline générale des Forces de Défense (décret n° 2007/199) : 151 articles et 309 fautes avec les sanctions maximales par grade.
+Application de consultation des textes militaires : le règlement de discipline générale des Forces de Défense (décret n° 2007/199, 151 articles et 309 fautes avec les sanctions maximales par grade) et le Code de justice militaire (loi n° 2017/012, 71 articles).
 
 Le texte officiel fait foi.
 
@@ -14,6 +14,7 @@ Le texte officiel fait foi.
 | `icon-192.png`, `icon-512.png` | Icônes de l'application. |
 | `data/rdg_index.json` | Articles du règlement (référence). |
 | `data/rdg_fautes.json` | Fautes de l'annexe IV et sanctions (référence). |
+| `data/code_justice_militaire.json` | Code de justice militaire, loi n° 2017/012 (référence, 71 articles). |
 | `.gitlab-ci.yml` | Publication sur GitLab Pages. |
 | `.nojekyll` | Désactive le traitement Jekyll sur GitHub Pages. |
 
